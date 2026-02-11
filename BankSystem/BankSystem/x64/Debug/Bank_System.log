@@ -1,0 +1,58 @@
+﻿  Bank_System.cpp
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsString.h(39,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsString.h(44,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsString.h(56,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsString.h(193,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsString.h(324,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsString.h(372,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsUser.h(214,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank_System.cpp')
+      C:\Users\100363746\source\repos\Bank_System\BankSystem\clsUser.h(26,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsBankClients.h(30,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsBankClients.h(359,16): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsBankClients.h(365,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsBankClients.h(377,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsShowTransferScreen.h(47,58): warning C4244: '=': conversion from 'T' to 'float', possible loss of data
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsShowTransferScreen.h(47,58): warning C4244:         with
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsShowTransferScreen.h(47,58): warning C4244:         [
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsShowTransferScreen.h(47,58): warning C4244:             T=double
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsShowTransferScreen.h(47,58): warning C4244:         ]
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsCurrency.h(27,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsFindCurrencyScreen.h(16,17): warning C4129: 'C': unrecognized character escape sequence
+  (compiling source file 'Bank_System.cpp')
+  
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsBankClients.h(305,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\100363746\source\repos\Bank_System\BankSystem\clsUser.h(376,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Bank_System.vcxproj -> C:\Users\100363746\source\repos\Bank_System\BankSystem\x64\Debug\BankSystem.exe

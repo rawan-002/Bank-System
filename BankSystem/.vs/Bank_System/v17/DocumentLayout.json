@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\commands.sh||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|solutionrelative:commands.sh||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\clsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|solutionrelative:clsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|solutionrelative:clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\Bank_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5C9E52E1-FBF8-4606-8CA9-E59C726C1AD0}|Bank_System.vcxproj|solutionrelative:Bank_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "commands.sh",
+              "DocumentMoniker": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\commands.sh",
+              "RelativeDocumentMoniker": "commands.sh",
+              "ToolTip": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\commands.sh",
+              "RelativeToolTip": "commands.sh",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-11T11:57:57.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-11T11:57:47.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsMainScreen.h",
+              "DocumentMoniker": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\clsMainScreen.h",
+              "RelativeDocumentMoniker": "clsMainScreen.h",
+              "ToolTip": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\clsMainScreen.h",
+              "RelativeToolTip": "clsMainScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-11T11:25:37.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsScreen.h",
+              "DocumentMoniker": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\clsScreen.h",
+              "RelativeDocumentMoniker": "clsScreen.h",
+              "ToolTip": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\clsScreen.h",
+              "RelativeToolTip": "clsScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-11T11:25:23.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bank_System.cpp",
+              "DocumentMoniker": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\Bank_System.cpp",
+              "RelativeDocumentMoniker": "Bank_System.cpp",
+              "ToolTip": "C:\\Users\\100363746\\source\\repos\\Bank_System\\BankSystem\\Bank_System.cpp",
+              "RelativeToolTip": "Bank_System.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-11T11:25:04.877Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
